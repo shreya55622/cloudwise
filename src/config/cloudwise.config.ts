@@ -35,9 +35,9 @@ export const HACKATHON_META = {
   event: "Cloud Hackathon 2026",
   course: "Fundamental Cloud Computing (25VA302)",
   institution: "ABES Engineering College, Ghaziabad · Department of CSE",
-  defaultRollNo: process.env.STUDENT_ROLL_NO || "PENDING_ROLL_NO",
-  defaultName: process.env.STUDENT_NAME || "Student Name",
-  defaultSection: process.env.STUDENT_SECTION || "CSE",
+  defaultRollNo: process.env.STUDENT_ROLL_NO || "2500320101116",
+  defaultName: process.env.STUDENT_NAME || "Shreya Bhardwaj",
+  defaultSection: process.env.STUDENT_SECTION || "CSE 33 · B.Tech (CSE)",
 } as const;
 
 export type IaasVmSizeId = "iaas-small" | "iaas-medium" | "iaas-large";

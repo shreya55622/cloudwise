@@ -3,9 +3,9 @@
 ## 1. Project overview
 
 - **Project name:** CloudWise
-- **Name:** `[YOUR FULL NAME]`
-- **University roll number:** `[YOUR ROLL NUMBER]`
-- **Section:** `[CSE 1 / CSE 2 / CSE 3 / CSE AIML / CSE DS]`
+- **Name:** Shreya Bhardwaj
+- **University roll number:** `2500320101116`
+- **Class / Section:** CSE 33 · B.Tech (Branch: CSE)
 - **Problem chosen:** Problem 2 · CloudWise
 - **Summary (≤ 15 words):** Startup cloud advisor recommending models, comparing ABES Cloud costs, and simulating 24-hour elasticity.
 
@@ -177,7 +177,7 @@ curl -X POST https://<your-app>.vercel.app/api/estimate \
 
 - **Live demo (frontend):** `[PASTE YOUR VERCEL URL HERE]`
 - **Health endpoint:** `[PASTE YOUR VERCEL URL]/health`
-- **Public GitHub repository:** `[PASTE YOUR GITHUB REPO URL HERE]`
+- **Public GitHub repository:** https://github.com/shreya55622/cloudwise
 - **Demo video (2–3 min, unlisted YouTube / Drive):** `[PASTE YOUR DEMO VIDEO URL HERE]`
 - **Architecture diagram:** [`docs/architecture-diagram.png`](./docs/architecture-diagram.png) ([SVG source](./docs/architecture-diagram.svg))
 
