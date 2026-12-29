@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowSlate" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#059669"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="700" fill="url(#bgGrad)"/>
+
+  <!-- Header Banner -->
+  <rect width="1200" height="86" fill="url(#headerGrad)"/>
+  <text x="48" y="42" fill="#ffffff" font-size="26" font-weight="700">CloudWise — Cloud Architecture Diagram</text>
+  <text x="48" y="68" fill="#bfdbfe" font-size="14" font-weight="500">ABES Cloud Hackathon 2026 · Problem 2 · Serverless · Stateless · 100% Free-Tier Stack</text>
+  <rect x="945" y="24" width="210" height="38" rx="19" fill="#059669"/>
+  <text x="1050" y="48" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Zero-Cost · No Credit Card</text>
+
+  <!-- Column labels -->
+  <text x="145" y="128" text-anchor="middle" fill="#64748b" font-size="12" font-weight="700" letter-spacing="1">CLIENT &amp; SOURCE</text>
+  <text x="530" y="128" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700" letter-spacing="1">VERCEL HOBBY (PAAS · SERVERLESS)</text>
+  <text x="990" y="128" text-anchor="middle" fill="#059669" font-size="12" font-weight="700" letter-spacing="1">MANAGED CLOUD SERVICES</text>
+
+  <!-- Dashed Vercel Boundary Box -->
+  <rect x="295" y="142" width="470" height="456" rx="18" fill="#ffffff" fill-opacity="0.65" stroke="#93c5fd" stroke-width="2" stroke-dasharray="8 6"/>
+
+  <!-- End Users Box -->
+  <rect x="42" y="185" width="206" height="130" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="42" y="185" width="206" height="34" rx="14" fill="#0f172a"/>
+  <rect x="42" y="205" width="206" height="14" fill="#0f172a"/>
+  <text x="145" y="207" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Users / Evaluators</text>
+  <text x="145" y="242" text-anchor="middle" fill="#334155" font-size="12">Web Browser (Desktop/Mobile)</text>
+  <text x="145" y="262" text-anchor="middle" fill="#475569" font-size="11">• Workload Form &amp; Charts</text>
+  <text x="145" y="280" text-anchor="middle" fill="#475569" font-size="11">• Shareable /scenario/{id}</text>
+  <text x="145" y="298" text-anchor="middle" fill="#475569" font-size="11">• Client-side PDF Export</text>
+
+  <!-- API Consumer / Evaluator Script -->
+  <rect x="42" y="348" width="206" height="100" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="42" y="348" width="206" height="32" rx="14" fill="#334155"/>
+  <rect x="42" y="366" width="206" height="14" fill="#334155"/>
+  <text x="145" y="369" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">REST API Clients</text>
+  <text x="145" y="400" text-anchor="middle" fill="#334155" font-size="12">curl / Postman / Grader Bot</text>
+  <text x="145" y="420" text-anchor="middle" fill="#059669" font-family="monospace" font-size="11">GET /health</text>
+  <text x="145" y="436" text-anchor="middle" fill="#1d4ed8" font-family="monospace" font-size="11">POST /api/estimate</text>
+
+  <!-- GitHub Repo Box -->
+  <rect x="42" y="482" width="206" height="114" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="42" y="482" width="206" height="32" rx="14" fill="#1f2937"/>
+  <rect x="42" y="500" width="206" height="14" fill="#1f2937"/>
+  <text x="145" y="503" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">GitHub (SaaS · VCS)</text>
+  <text x="145" y="534" text-anchor="middle" fill="#334155" font-size="12">Public Repository</text>
+  <text x="145" y="553" text-anchor="middle" fill="#475569" font-size="11">Auto CI/CD deploy on push</text>
+  <text x="145" y="571" text-anchor="middle" fill="#475569" font-size="11">Injects VERCEL_GIT_COMMIT_SHA</text>
+
+  <!-- Frontend Layer -->
+  <rect x="328" y="168" width="404" height="142" rx="14" fill="#ffffff" stroke="#3b82f6" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="328" y="168" width="404" height="34" rx="14" fill="#1d4ed8"/>
+  <rect x="328" y="188" width="404" height="14" fill="#1d4ed8"/>
+  <text x="530" y="190" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Frontend Layer · Next.js 15 App Router (Edge CDN)</text>
+  <text x="350" y="226" fill="#0f172a" font-size="12" font-weight="600">Pages (React 19 + Tailwind CSS + Recharts):</text>
+  <text x="350" y="246" fill="#475569" font-size="11.5">• / (Estimator, Costs, Elasticity, Mixed Plan, Break-Even)</text>
+  <text x="350" y="264" fill="#475569" font-size="11.5">• /scenarios  &amp;  /scenario/[id]  (Cloud-backed shareable links)</text>
+  <text x="350" y="282" fill="#475569" font-size="11.5">• /compare  (Side-by-side comparison)  &amp;  /how-we-decide</text>
+  <text x="350" y="299" fill="#1d4ed8" font-size="10.5" font-weight="700">Service Model: PaaS (Static assets on Global Edge + SSR)</text>
+
+  <!-- Backend Serverless API Layer -->
+  <rect x="328" y="336" width="404" height="156" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="328" y="336" width="404" height="34" rx="14" fill="#1e40af"/>
+  <rect x="328" y="356" width="404" height="14" fill="#1e40af"/>
+  <text x="530" y="358" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Backend API · Vercel Serverless Functions (Node.js)</text>
+  <text x="350" y="392" fill="#0f172a" font-family="monospace" font-size="11.5">GET  /health            → {roll_no, problem: 2, commit}</text>
+  <text x="350" y="411" fill="#0f172a" font-family="monospace" font-size="11.5">POST /api/estimate      → Full cost &amp; elasticity JSON</text>
+  <text x="350" y="430" fill="#0f172a" font-family="monospace" font-size="11.5">GET/POST /api/scenarios → List &amp; save scenarios</text>
+  <text x="350" y="449" fill="#0f172a" font-family="monospace" font-size="11.5">GET/DEL  /api/scenarios/[id]</text>
+  <text x="350" y="468" fill="#0f172a" font-family="monospace" font-size="11.5">POST /api/ai-parse      → Plain-English form auto-fill</text>
+  <text x="350" y="485" fill="#1e40af" font-size="10.5" font-weight="700">Stateless · Auto-scales to zero · Zod validation</text>
+
+  <!-- Shared Config Module -->
+  <rect x="328" y="516" width="404" height="62" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="530" y="541" text-anchor="middle" fill="#1e3a8a" font-size="12.5" font-weight="700">Shared Core Engine (Single Source of Truth)</text>
+  <text x="530" y="562" text-anchor="middle" fill="#334155" font-family="monospace" font-size="11">src/config/cloudwise.config.ts  +  src/lib/calculator.ts</text>
+
+  <!-- Database Layer -->
+  <rect x="822" y="185" width="334" height="165" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="822" y="185" width="334" height="34" rx="14" fill="#059669"/>
+  <rect x="822" y="205" width="334" height="14" fill="#059669"/>
+  <text x="989" y="207" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Database · Neon / Supabase Postgres</text>
+  <text x="844" y="242" fill="#0f172a" font-size="12" font-weight="600">Table: scenarios (Auto-created via SSL pg Pool)</text>
+  <text x="844" y="262" fill="#475569" font-family="monospace" font-size="11">• id TEXT PRIMARY KEY (cw-xxxxxxxxxx)</text>
+  <text x="844" y="280" fill="#475569" font-family="monospace" font-size="11">• name TEXT NOT NULL</text>
+  <text x="844" y="298" fill="#475569" font-family="monospace" font-size="11">• workload JSONB  |  estimate_summary JSONB</text>
+  <text x="844" y="316" fill="#475569" font-family="monospace" font-size="11">• created_at TIMESTAMPTZ DEFAULT NOW()</text>
+  <text x="844" y="338" fill="#047857" font-size="10.5" font-weight="700">Service Model: PaaS (DBaaS) · Free Tier · TLS</text>
+
+  <!-- AI Optional Service -->
+  <rect x="822" y="380" width="334" height="114" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="822" y="380" width="334" height="34" rx="14" fill="#7c3aed"/>
+  <rect x="822" y="400" width="334" height="14" fill="#7c3aed"/>
+  <text x="989" y="402" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Optional AI · Hugging Face Router API</text>
+  <text x="844" y="436" fill="#334155" font-size="11.5">• Model: Qwen2.5-7B-Instruct (card-free tier)</text>
+  <text x="844" y="455" fill="#475569" font-size="11.5">• Converts plain English → validated JSON inputs</text>
+  <text x="844" y="474" fill="#475569" font-size="11.5">• Built-in rule parser fallback if HF_TOKEN unset</text>
+  <text x="844" y="489" fill="#6d28d9" font-size="10" font-weight="700">Service Model: SaaS (Inference API)</text>
+
+  <!-- Security / Env Box -->
+  <rect x="822" y="520" width="334" height="76" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="989" y="544" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Secrets &amp; Configuration</text>
+  <text x="989" y="564" text-anchor="middle" fill="#475569" font-family="monospace" font-size="10.5">DATABASE_URL · STUDENT_ROLL_NO · HF_TOKEN</text>
+  <text x="989" y="582" text-anchor="middle" fill="#64748b" font-size="10.5">Stored in Vercel Env Vars only (no secrets in Git)</text>
+
+  <!-- Arrows -->
+  <line x1="248" y1="245" x2="320" y2="245" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <text x="284" y="237" text-anchor="middle" fill="#1d4ed8" font-size="10" font-weight="600">HTTPS</text>
+
+  <line x1="248" y1="398" x2="320" y2="398" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+  <text x="284" y="390" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">REST/JSON</text>
+
+  <line x1="248" y1="538" x2="290" y2="538" stroke="#475569" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrowSlate)"/>
+  <text x="272" y="528" text-anchor="middle" fill="#475569" font-size="9.5" font-weight="600">Git Push</text>
+
+  <!-- Frontend to API -->
+  <line x1="530" y1="310" x2="530" y2="331" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Shared Engine arrow -->
+  <line x1="530" y1="516" x2="530" y2="496" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+
+  <!-- Backend to Postgres -->
+  <path d="M 732 390 L 780 390 L 780 268 L 814 268" fill="none" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <text x="780" y="256" text-anchor="middle" fill="#059669" font-size="10" font-weight="700">SQL/TLS</text>
+
+  <!-- Backend to Hugging Face -->
+  <line x1="732" y1="442" x2="814" y2="442" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#arrowPurple)"/>
+  <text x="774" y="434" text-anchor="middle" fill="#7c3aed" font-size="10" font-weight="600">Optional</text>
+
+  <!-- Footer -->
+  <text x="600" y="646" text-anchor="middle" fill="#475569" font-size="12" font-weight="500">Object Storage: Not needed (PDF reports are generated client-side in the browser via jsPDF — zero server disk state).</text>
+  <text x="600" y="670" text-anchor="middle" fill="#64748b" font-size="11">ABES Engineering College, Ghaziabad · Department of CSE · CloudWise (Problem 2) · Fundamental Cloud Computing (25VA302)</text>
+</svg>

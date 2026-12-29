@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Inter", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --cw-bg: #f5f7fb;
+  --cw-surface: #ffffff;
+  --cw-surface-muted: #f1f5f9;
+  --cw-border: #e2e8f0;
+  --cw-border-strong: #cbd5e1;
+  --cw-text: #0f172a;
+  --cw-text-muted: #475569;
+  --cw-primary: #1d4ed8;
+  --cw-primary-soft: #eff6ff;
+  --cw-success: #059669;
+  --cw-warning: #d97706;
+  --cw-danger: #dc2626;
+}
+
+html,
+body {
+  background-color: var(--cw-bg);
+  color: var(--cw-text);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Crisp card styling helper */
+.cw-card {
+  background: var(--cw-surface);
+  border: 1px solid var(--cw-border);
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
